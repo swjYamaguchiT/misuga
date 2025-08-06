@@ -1,0 +1,12 @@
+{
+// Script Deployment URL for the deployed vscodeExtensionRestlet.js
+    "netSuiteUpload.restlet": "https://7286363-sb1.restlets.api.netsuite.com/app/site/hosting/restlet.nl?script=610&deploy=1",
+    // "netSuiteUpload.rootDirectory": "SuiteScripts\\Yamaguchi(SW_TEST)",
+    "netSuiteUpload.rootDirectory": "SuiteScripts",
+    "netSuiteUpload.tempFolder": "C:\\Users\\SW22-015\\Documents\\SuiteScript\\misuga\\src",
+    "netSuiteUpload.consumerToken": "29c7c46bfb081d29c74530ecf0cfa6db6b1b7b76da2ab60427f74e24684f58e3",
+    "netSuiteUpload.consumerSecret": "db53617b70d6918f4b95ba3fdc5c817eeda172f7019769003c488417f54a7e0d",
+    "netSuiteUpload.netSuiteKey": "416a4c1dd63b44fed9ca2b475cba7f3f8c8c2d5d6b357973d487f3aa0a9df643",
+    "netSuiteUpload.netSuiteSecret": "6a9a8ff9f25aca1aee5ca2fb39a30bc973044b3a098ee4415ab45456fa52f61f",
+    "netSuiteUpload.realm": "7286363_SB1",
+}
